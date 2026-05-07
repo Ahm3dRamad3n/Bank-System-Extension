@@ -1,0 +1,222 @@
+United States of America#//#USD#//#US Dollar#//#1.000000
+Afghanistan#//#AFN#//#Afghanistan Afghani#//#68.636139
+Albania#//#ALL#//#Albania Lek(e)#//#84.290627
+Algeria#//#DZD#//#Algerian Dinar#//#130.295792
+American Samoa#//#USD#//#US Dollar#//#1.000000
+France#//#EUR#//#Euro#//#0.864575
+Angola#//#AOA#//#Angolan Kwanza#//#922.549072
+Anguilla#//#XCD#//#E.C. Dollar#//#2.700000
+Antigua and Barbuda#//#XCD#//#E.C. Dollar#//#2.700000
+Argentina#//#ARS#//#Argentine Peso#//#1351.170044
+Armenia#//#AMD#//#Armenian Dram#//#383.890808
+Aruba#//#AWG#//#Aruban Guilder#//#1.790000
+Australia#//#AUD#//#Australian Dollar#//#1.545773
+Austria#//#EUR#//#Euro#//#0.864575
+Azerbaijan#//#AZN#//#Azerbaijan Manat#//#1.699798
+Bahamas#//#BSD#//#Bahamian Dollar#//#1.000000
+Bahrain#//#BHD#//#Bahraini Dinar#//#0.376000
+Bangladesh#//#BDT#//#Bangladesh Taka#//#121.762543
+Barbados#//#BBD#//#Barbados Dollar#//#2.000000
+Belarus#//#BYN#//#Belarusian Ruble#//#3.161628
+Belgium#//#EUR#//#Euro#//#0.864575
+Belize#//#BZD#//#Belize Dollar#//#2.000000
+Benin#//#XOF#//#CFA Franc#//#567.123230
+Bermuda#//#BMD#//#Bermuda Dollar#//#1.000000
+Bhutan#//#BTN#//#Bhutan Ngultrum#//#87.840240
+Bolivia#//#BOB#//#Bolivia Boliviano#//#6.856206
+Bosnia and Herzegovina#//#BAM#//#Bosnia and Herzegovina Convertible Mark#//#1.690959
+Botswana#//#BWP#//#Botswana Pula#//#14.340933
+Brazil#//#BRL#//#Brazilian Real#//#5.504602
+Brunei#//#BND#//#Brunei Dollar#//#1.287767
+Bulgaria#//#BGN#//#Bulgarian Lev#//#1.691283
+Burkina Faso#//#XOF#//#CFA Franc#//#567.123230
+Burundi#//#BIF#//#Burundi Franc#//#2972.704834
+Cambodia#//#KHR#//#Cambodian Riel#//#4022.133789
+Cameroon#//#XAF#//#CFA Franc#//#567.123230
+Canada#//#CAD#//#Canadian Dollar#//#1.377771
+Canary Islands#//#EUR#//#Euro#//#0.864575
+Cape Verde#//#CVE#//#Cape Verde Escudo#//#95.332230
+Cayman Islands#//#KYD#//#Cayman Is. Dollar#//#0.833333
+Central African Republic#//#XAF#//#CFA Franc#//#567.123230
+Chad#//#XAF#//#CFA Franc#//#567.123230
+Chile#//#CLP#//#Chilean Peso#//#965.309998
+China#//#CNY#//#Chinese Renminbi#//#7.188299
+Colombia#//#COP#//#Colombian Peso#//#4089.559814
+Comoros#//#KMF#//#Comoros Franc#//#425.342438
+Congo#//#XAF#//#CFA Franc#//#567.123230
+"Congo, Dem. Rep."#//#CDF#//#"Congo Franc, Dem. Rep.of"#//#2891.401611
+Cook Islands#//#NZD#//#New Zealand Dollar#//#1.694213
+Costa Rica#//#CRC#//#Costa Rica Colon#//#503.999847
+Cote d'Ivoire#//#XOF#//#CFA Franc#//#567.123230
+Croatia#//#HRK#//#Croatia Kuna#//#6.514132
+Cuba#//#CUP#//#Cuban Peso#//#24.000000
+Cyprus#//#EUR#//#Euro#//#0.864575
+Czech Republic#//#CZK#//#Czech Koruna#//#21.277384
+Denmark#//#DKK#//#Danish Krone#//#6.448726
+Djibouti#//#DJF#//#Djibouti Francs#//#177.720993
+Dominica#//#XCD#//#E.C. Dollar#//#2.700000
+Dominican Republic#//#DOP#//#Dominican Peso#//#60.410812
+East Timor#//#USD#//#US Dollar#//#1.000000
+Ecuador#//#USD#//#US Dollar#//#1.000000
+Egypt#//#EGP#//#Egyptian Pound#//#48.540001
+El Salvador#//#USD#//#US Dollar#//#1.000000
+Equatorial Guinea#//#XAF#//#CFA Franc#//#567.123230
+Eritrea#//#ERN#//#Eritrea Nakfa#//#15.000000
+Estonia#//#EUR#//#Euro#//#0.864575
+"Eswatini, Kingdom of"#//#SZL#//#Lilangeni#//#17.924522
+Ethiopia#//#ETB#//#Ethiopian Birr#//#137.588150
+Fiji#//#FJD#//#Fiji Dollar#//#2.266704
+Finland#//#EUR#//#Euro#//#0.864575
+France#//#EUR#//#Euro#//#0.864575
+French Guiana#//#EUR#//#Euro#//#0.864575
+French Polynesia#//#XPF#//#CFP Franc#//#103.171326
+Gabon#//#XAF#//#CFA Franc#//#567.123230
+Gambia#//#GMD#//#Gambian Dalasi#//#72.823891
+Georgia#//#GEL#//#Georgian Lari#//#2.700249
+Germany#//#EUR#//#Euro#//#0.864575
+Ghana#//#GHS#//#Ghana Cedi#//#11.023402
+Gibraltar#//#GIP#//#Gibraltar Pound#//#0.752305
+Greece#//#EUR#//#Euro#//#0.864575
+Greenland#//#DKK#//#Danish Krone#//#6.448726
+Grenada#//#XCD#//#E.C. Dollar#//#2.700000
+Guadeloupe#//#EUR#//#Euro#//#0.864575
+Guam#//#USD#//#US Dollar#//#1.000000
+Guatemala#//#GTQ#//#Guatemala Quetzal(es)#//#7.647579
+Guinea#//#GNF#//#Guinean Franc#//#8699.946289
+Guinea-Bissau#//#XOF#//#CFA Franc#//#567.123230
+Guyana#//#GYD#//#Guyana Dollar#//#209.242233
+Haiti#//#HTG#//#Haiti Gourde#//#131.038239
+Honduras#//#HNL#//#Honduras Lempira#//#26.173847
+Hong Kong#//#HKD#//#HongKong Dollar#//#7.849938
+Hungary#//#HUF#//#Hungary Forint#//#344.727173
+Iceland#//#ISK#//#Iceland Krona#//#123.486992
+India#//#INR#//#Indian Rupee#//#87.840324
+Indonesia#//#IDR#//#Indonesia Rupiah#//#16392.853516
+Iran#//#IRR#//#Iranian Rial#//#42458.625000
+Iraq#//#IQD#//#Iraqi Dinar#//#1312.005859
+Ireland#//#EUR#//#Euro#//#0.864575
+Israel#//#ILS#//#Israel Shekel#//#3.449520
+Italy#//#EUR#//#Euro#//#0.864575
+Jamaica#//#JMD#//#Jamaican Dollar#//#159.526398
+Japan#//#JPY#//#Japanese Yen#//#147.557678
+Jordan#//#JOD#//#Jordanian Dinar#//#0.709000
+Kazakhstan#//#KZT#//#Kazakhstan Tenge#//#537.594238
+Kenya#//#KES#//#Kenyan Shilling#//#129.185440
+Kiribati#//#AUD#//#Australian Dollar#//#1.545773
+"Korea, D.P.R. of"#//#KPW#//#"Korean Won, North Korea"#//#110.000000
+"Korea, Republic of"#//#KRW#//#"Korean Won, South Korea"#//#1387.923584
+Kuwait#//#KWD#//#Kuwaiti Dinar#//#0.305720
+Kyrgyzstan#//#KGS#//#Kyrgyzstan Som#//#87.310448
+"Lao, People's Dem. Rep."#//#LAK#//#Laos Kip#//#21643.869141
+Latvia#//#EUR#//#Euro#//#0.864575
+Lebanon#//#LBP#//#Lebanese Pound#//#89500.000000
+Lesotho#//#LSL#//#Lesotho Loti#//#17.924522
+Liberia#//#LRD#//#Liberian Dollar#//#199.861847
+Libyan Arab Jamahiriya#//#LYD#//#Libyan Dinar#//#5.443199
+Liechtenstein#//#CHF#//#Swiss Franc#//#0.808208
+Lithuania#//#EUR#//#Euro#//#0.864575
+Luxembourg#//#EUR#//#Euro#//#0.864575
+Macao#//#MOP#//#Macao Pataca#//#8.085436
+Madagascar#//#MGA#//#"Malagasy Ariary, Madagascar"#//#4437.398926
+Malawi#//#MWK#//#Malawi Kwacha#//#1744.838379
+Malaysia#//#MYR#//#Malaysia Ringgit#//#4.227727
+Maldives#//#MVR#//#Maldives Rufiyaa#//#15.437135
+Mali#//#XOF#//#CFA Franc#//#567.123230
+Malta#//#EUR#//#Euro#//#0.864575
+Marshall Islands#//#USD#//#US Dollar#//#1.000000
+Martinique#//#EUR#//#Euro#//#0.864575
+Mauritania#//#MRU#//#Mauritania Ouguiya#//#39.890270
+Mauritius#//#MUR#//#Mauritius Rupee#//#46.101391
+Mexico#//#MXN#//#Mexican Peso#//#18.784971
+Micronesia#//#USD#//#US Dollar#//#1.000000
+"Moldova, Republic of"#//#MDL#//#Moldovan Leu#//#17.027121
+Monaco#//#EUR#//#Euro#//#0.864575
+Mongolia#//#MNT#//#Mongolia Tugrik#//#3564.811768
+Montenegro#//#EUR#//#Euro#//#0.864575
+Montserrat#//#XCD#//#E.C. Dollar#//#2.700000
+Morocco#//#MAD#//#Morocco Dirham#//#9.090554
+Mozambique#//#MZN#//#Mozambique Metical#//#63.910328
+Myanmar#//#MMK#//#Myanmar Kyat#//#2096.671143
+Namibia#//#NAD#//#Namibia Dollar#//#17.924522
+Nauru#//#AUD#//#Australian Dollar#//#1.545773
+Nepal#//#NPR#//#Nepalese Rupee#//#140.544373
+Netherlands#//#EUR#//#Euro#//#0.864575
+Netherlands Antilles#//#ANG#//#Netherlands Antilles Guilder#//#1.790000
+New Caledonia#//#XPF#//#CFP Franc#//#103.171326
+New Zealand#//#NZD#//#New Zealand Dollar#//#1.694213
+Nicaragua#//#NIO#//#Nicaragua Cordoba Oro#//#36.734436
+Niger#//#XOF#//#CFA Franc#//#567.123230
+Nigeria#//#NGN#//#Nigeria Naira#//#1529.180542
+Niue#//#NZD#//#New Zealand Dollar#//#1.694213
+"North Macedonia, Rep. of"#//#MKD#//#Denar#//#53.216122
+Northern Mariana Islands#//#USD#//#US Dollar#//#1.000000
+Norway#//#NOK#//#Norwegian Krone#//#10.260831
+Oman#//#OMR#//#Oman Rial#//#0.384497
+Pakistan#//#PKR#//#Pakistani Rupee#//#283.654297
+"Palau, Republic of"#//#USD#//#US Dollar#//#1.000000
+Panama#//#PAB#//#Panama Balboa#//#1.000000
+Papua New Guinea#//#PGK#//#Kina#//#4.143712
+Paraguay#//#PYG#//#Paraguay Guarani#//#7414.571289
+Peru#//#PEN#//#Sol#//#3.564655
+Philippines#//#PHP#//#Philippine Peso#//#57.572369
+Poland#//#PLN#//#Poland Zloty#//#3.702061
+Portugal#//#EUR#//#Euro#//#0.864575
+Puerto Rico#//#USD#//#US Dollar#//#1.000000
+Qatar#//#QAR#//#Qatari Rial#//#3.640000
+Reunion#//#EUR#//#Euro#//#0.864575
+Romania#//#RON#//#Romanian Leu#//#4.395392
+Russian Federation#//#RUB#//#Russian Rouble#//#80.065857
+Rwanda#//#RWF#//#Rwanda Franc#//#1464.885498
+Saint Helena#//#SHP#//#St.Helena Pound#//#0.752305
+Saint Kitts and Nevis#//#XCD#//#E.C. Dollar#//#2.700000
+Saint Lucia#//#XCD#//#E.C. Dollar#//#2.700000
+Samoa#//#WST#//#Samoa Tala#//#2.747013
+San Marino#//#EUR#//#Euro#//#0.864575
+Sao Tome and Principe#//#STN#//#Sao Tome Principe Dobra#//#21.182058
+Saudi Arabia#//#SAR#//#Saudi Riyal#//#3.750000
+Senegal#//#XOF#//#CFA Franc#//#567.123230
+Serbia#//#RSD#//#Serbian Dinar#//#101.451752
+Seychelles#//#SCR#//#Seychelles Rupee#//#14.530719
+Sierra Leone#//#SLE#//#Sierra Leone Leone#//#22.962757
+Singapore#//#SGD#//#Singapore Dollar#//#1.287767
+Slovakia#//#EUR#//#Euro#//#0.864575
+Slovenia#//#EUR#//#Euro#//#0.864575
+Solomon Islands#//#SBD#//#Solomon Is. Dollar#//#8.226647
+Somalia#//#SOS#//#Somali Shilling#//#571.409607
+South Africa#//#ZAR#//#South Africa Rand#//#17.924591
+South Sudan#//#SSP#//#South Sudanese Pound#//#4715.414551
+Spain#//#EUR#//#Euro#//#0.864575
+Sri Lanka#//#LKR#//#Sri Lanka Rupee#//#300.376221
+St. Vincent and the Grena#//#XCD#//#E.C. Dollar#//#2.700000
+Sudan#//#SDG#//#Sudanese Pound#//#449.141846
+Suriname#//#SRD#//#Surinamese Dollar#//#36.941532
+Sweden#//#SEK#//#Swedish Krona#//#9.675877
+Switzerland#//#CHF#//#Swiss Franc#//#0.808208
+Syrian Arab Republic#//#SYP#//#Syrian Pound#//#12905.376953
+Tajikistan#//#TJS#//#Tajikistan Somoni#//#9.574571
+"Tanzania, United Rep. of"#//#TZS#//#Tanzania Shilling#//#2497.926025
+Thailand#//#THB#//#Thai Baht#//#32.367046
+Togo#//#XOF#//#CFA Franc#//#567.123230
+Tokelau Islands#//#NZD#//#New Zealand Dollar#//#1.694213
+Tonga#//#TOP#//#Tonga Pa'anga#//#2.387469
+Trinidad and Tobago#//#TTD#//#Trinidad and Tobago Dollar#//#6.732367
+Tunisia#//#TND#//#Tunisian Dinar#//#2.898136
+Turkey#//#TRY#//#Turkish Lira#//#40.681099
+Turkmenistan#//#TMT#//#Turkmenistan Manat#//#3.500026
+Turks and Caicos Island#//#USD#//#US Dollar#//#1.000000
+Tuvalu#//#AUD#//#Australian Dollar#//#1.545773
+Uganda#//#UGX#//#Uganda Shilling#//#3557.151611
+Ukraine#//#UAH#//#Ukraine Hryvnia#//#41.666996
+United Arab Emirates#//#AED#//#United Arab Emirates Dirham#//#3.672500
+United Kingdom#//#GBP#//#U.K. Pound#//#0.752305
+Uruguay#//#UYU#//#Uruguay Peso#//#40.185429
+Uzbekistan#//#UZS#//#Uzbekistan Sum#//#12585.722656
+Vanuatu#//#VUV#//#Vanuatu Vatu#//#118.798340
+Venezuela#//#VES#//#Bolivar Digital#//#128.240906
+Viet Nam#//#VND#//#Viet Nam Dong#//#26153.943359
+Virgin Islands (UK)#//#USD#//#US Dollar#//#1.000000
+Virgin Islands (USA)#//#USD#//#US Dollar#//#1.000000
+Wallis and Futuna Islands#//#XPF#//#CFP Franc#//#103.171326
+"Yemen, Republic of"#//#YER#//#Yemeni Rial#//#240.330322
+Zambia#//#ZMW#//#Zambia Kwacha#//#22.938744
+Zimbabwe#//#ZWL#//#Zimbabwe RTGS dollar#//#26.772400
